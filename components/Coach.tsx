@@ -20,7 +20,7 @@ export default function Coach({ profile }: { profile: any }) {
     <>
       <header className="bar-top">
         <div className="brand"><i>TT</i>D1 Coach</div>
-        <span className="tag">{profile.full_name}</span>
+        <button className="link" style={{ minHeight: 36, padding: 0 }} onClick={() => sb.auth.signOut()}>Sign out</button>
       </header>
       <main className="view">
         {tab === 'today' && <Today />}
